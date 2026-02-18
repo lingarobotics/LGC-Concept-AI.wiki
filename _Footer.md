@@ -8,5 +8,6 @@
 
 ---
 
-Maintained by Linga Robotics  
+Maintained by Ramalingam Jayavelu  
+Founder — Linga Robotics  
 LGC Concept AI — Structured Learning Architecture
